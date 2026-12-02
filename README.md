@@ -94,6 +94,7 @@ Agentic retrievers find evidence for multi-hop questions by searching and reason
 
 - **Project folder:** [PGER-Agent-Level-Evidence-Recall-Without-the-Agent](./PGER-Agent-Level-Evidence-Recall-Without-the-Agent/)
 - **Current PDF v1.0:** [Download manuscript](https://github.com/vjgits/Research-Papers/raw/main/PGER-Agent-Level-Evidence-Recall-Without-the-Agent/paper/v1.0/PGER-Agent-Level-Evidence-Recall-Without-the-Agent-v1.0.pdf)
+- **Evaluation package:** [evaluation-package](./PGER-Agent-Level-Evidence-Recall-Without-the-Agent/evaluation-package/)
 - **Paper and evaluation package (v1.0):** [doi:10.5281/zenodo.24738723](https://doi.org/10.5281/zenodo.24738723)
 - **All versions (concept DOI):** [doi:10.5281/zenodo.24738722](https://doi.org/10.5281/zenodo.24738722)
 - **arXiv:** pending endorsement

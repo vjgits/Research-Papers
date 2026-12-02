@@ -1,0 +1,87 @@
+{
+ "note": "System-level API cost from provider spending ledgers under the documented reconciliation rules; run_seconds = batch wall time. Per-question cost is deliberately not released.",
+ "cost": {
+  "musique": {
+   "PGER-DS+": {
+    "usd_per_q": 0.00888,
+    "usd_total": 4.442,
+    "run_seconds": 5211.8
+   },
+   "AgenticSAG2_published": {
+    "usd_per_q": 0.03974,
+    "usd_total": 19.8706,
+    "run_seconds": 3261.3
+   },
+   "AgenticSAG2_matched": {
+    "usd_per_q": 0.00989,
+    "usd_total": 4.9439,
+    "run_seconds": 5363.6
+   },
+   "IRCoT": {
+    "usd_per_q": 0.00077,
+    "usd_total": 0.3854,
+    "run_seconds": 525.2
+   },
+   "HippoRAG2": {
+    "usd_per_q": 4e-05,
+    "usd_total": 0.0195,
+    "run_seconds": 263.0,
+    "index_usd": 2.6639,
+    "index_seconds": 391.9,
+    "usd_per_q_incl_index": 0.00537
+   }
+  },
+  "frames": {
+   "PGER-DS+": {
+    "usd_per_q": 0.00776,
+    "usd_total": 1.2022,
+    "run_seconds": 1672.4
+   },
+   "AgenticSAG2_published": {
+    "usd_per_q": 0.04147,
+    "usd_total": 6.4274,
+    "run_seconds": 1232.7
+   },
+   "AgenticSAG2_matched": {
+    "usd_per_q": 0.00843,
+    "usd_total": 1.307,
+    "run_seconds": 1839.0
+   },
+   "IRCoT": {
+    "usd_per_q": 0.00091,
+    "usd_total": 0.1409,
+    "run_seconds": 881.6
+   }
+  },
+  "mhrag": {
+   "PGER-DS+": {
+    "usd_per_q": 0.00758,
+    "usd_total": 1.0382,
+    "run_seconds": 1091.6
+   },
+   "AgenticSAG2_published": {
+    "usd_per_q": 0.03902,
+    "usd_total": 5.3453,
+    "run_seconds": 1113.5
+   },
+   "AgenticSAG2_matched": {
+    "usd_per_q": 0.00746,
+    "usd_total": 1.0217,
+    "run_seconds": 1320.4
+   },
+   "IRCoT": {
+    "usd_per_q": 0.00081,
+    "usd_total": 0.1109,
+    "run_seconds": 199.3
+   },
+   "HippoRAG2": {
+    "usd_per_q": 4e-05,
+    "usd_total": 0.006,
+    "run_seconds": 70.5,
+    "index_usd": 1.1935,
+    "index_seconds": 115.2,
+    "usd_per_q_incl_index": 0.00876
+   }
+  }
+ }
+}

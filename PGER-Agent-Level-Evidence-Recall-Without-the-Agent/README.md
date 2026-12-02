@@ -11,6 +11,7 @@ questions whose IDs had not been used in development.
 
 - **Project folder:** [PGER-Agent-Level-Evidence-Recall-Without-the-Agent](./)
 - **Current PDF v1.0:** [Download manuscript](./paper/v1.0/PGER-Agent-Level-Evidence-Recall-Without-the-Agent-v1.0.pdf)
+- **Evaluation package (browse here):** [evaluation-package](./evaluation-package/)
 - **Paper and evaluation package (v1.0):** [doi:10.5281/zenodo.24738723](https://doi.org/10.5281/zenodo.24738723)
 - **All versions (concept DOI):** [doi:10.5281/zenodo.24738722](https://doi.org/10.5281/zenodo.24738722)
 - **arXiv:** pending endorsement
@@ -62,11 +63,11 @@ over sub-question clusters. "Matches" means the lower end of the interval stays 
 
 ## Reproducing
 
-The evaluation package (`pger-eval-v1.zip`) is in the Zenodo record. It needs no network,
-API key or GPU:
+The evaluation package is in [`evaluation-package/`](./evaluation-package/) and, as
+`pger-eval-v1.zip`, in the Zenodo record. It needs no network, API key or GPU:
 
 ```bash
-unzip pger-eval-v1.zip && cd pger-eval-v1
+cd evaluation-package
 python3 code/reproduce.py            # ends with "CHECK ... PASS"
 python3 code/reproduce.py --score MY.jsonl musique   # score your own system
 ```

@@ -1,0 +1,108 @@
+{
+ "CALL_LEVEL_MEASURED": {
+  "DEFAULT": {
+   "calls": 57,
+   "status": {
+    "ok": 45,
+    "empty_output_at_token_limit": 11,
+    "error": 1
+   },
+   "providers": {
+    "Wafer": 8,
+    "Pearl Research": 13,
+    "Cohere": 8,
+    "ModelRun": 1,
+    "River": 1,
+    "Cloudflare": 3,
+    "Sail Research": 9,
+    "Relace": 1,
+    "Ambient": 3,
+    "Pareto Inference": 5,
+    "DeepInfra": 2,
+    "Inceptron": 1,
+    "null": 1,
+    "Baidu": 1
+   },
+   "latency_s_median": 37.4,
+   "latency_s_p90": 80.4,
+   "reasoning_tokens_median": 7392.5,
+   "reasoning_tokens_p90": 16000.0,
+   "out_tokens_median": 7487.0,
+   "token_limit_hits": 11,
+   "usd_total": 0.2259,
+   "usd_per_call_mean": 0.00396,
+   "cost_worst_case_held": 0
+  },
+  "SAIL": {
+   "calls": 57,
+   "status": {
+    "ok": 55,
+    "empty_output_at_token_limit": 2
+   },
+   "providers": {
+    "Sail Research": 57
+   },
+   "latency_s_median": 16.4,
+   "latency_s_p90": 38.2,
+   "reasoning_tokens_median": 2996,
+   "reasoning_tokens_p90": 7796.4,
+   "out_tokens_median": 3214,
+   "token_limit_hits": 2,
+   "usd_total": 0.0435,
+   "usd_per_call_mean": 0.00076,
+   "cost_worst_case_held": 0
+  },
+  "PEARL": {
+   "calls": 57,
+   "status": {
+    "ok": 51,
+    "empty_output_at_token_limit": 6
+   },
+   "providers": {
+    "Pearl Research": 57
+   },
+   "latency_s_median": 37.2,
+   "latency_s_p90": 72.5,
+   "reasoning_tokens_median": 7605,
+   "reasoning_tokens_p90": 15852.4,
+   "out_tokens_median": 7714,
+   "token_limit_hits": 6,
+   "usd_total": 0.1772,
+   "usd_per_call_mean": 0.00311,
+   "cost_worst_case_held": 0
+  }
+ },
+ "gates": {
+  "SAIL": {
+   "acc_vs_logged_ge0": false,
+   "acc_vs_default_ge0": false,
+   "no_hop_decline": false,
+   "latency_median_below_default": true,
+   "latency_p90_below_default": true,
+   "cost_le_default": true,
+   "limit_hits_le_default": true,
+   "ALL_PASS": false
+  },
+  "PEARL": {
+   "acc_vs_logged_ge0": false,
+   "acc_vs_default_ge0": false,
+   "no_hop_decline": false,
+   "latency_median_below_default": true,
+   "latency_p90_below_default": true,
+   "cost_le_default": true,
+   "limit_hits_le_default": true,
+   "ALL_PASS": false
+  },
+  "SAIL_THEN_PEARL": {
+   "acc_vs_logged_ge0": false,
+   "acc_vs_default_ge0": false,
+   "no_hop_decline": false,
+   "latency_median_below_default": true,
+   "latency_p90_below_default": true,
+   "cost_le_default": true,
+   "limit_hits_le_default": true,
+   "ALL_PASS": false
+  }
+ },
+ "spend_total": 0.4466
+}

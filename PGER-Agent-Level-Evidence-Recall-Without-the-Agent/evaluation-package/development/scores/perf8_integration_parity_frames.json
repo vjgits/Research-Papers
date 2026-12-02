@@ -1,0 +1,12 @@
+{
+ "dataset": "frames",
+ "questions": 157,
+ "items_compared": 1180,
+ "mismatches": 0,
+ "MEASURED_cpu_s_total": {
+  "original": 239.6,
+  "patched": 180.5
+ },
+ "note": "patched pass benefits from the per-process memo filled during its own run only (memo starts empty after apply)",
+ "full_prompts_compared": 157
+}

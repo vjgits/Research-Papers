@@ -1,0 +1,11 @@
+{
+ "note": "Aggregate cost from provider spending ledgers (USD per question, 500 questions).",
+ "cost_per_question_usd": {
+  "PGER": 0.017787282,
+  "AgenticSAG2_published": 0.038258292943999996,
+  "AgenticSAG2_matched": [
+   0.008736387858000001,
+   0.008983577658
+  ]
+ }
+}

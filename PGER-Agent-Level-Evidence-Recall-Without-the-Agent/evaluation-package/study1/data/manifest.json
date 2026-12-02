@@ -1,0 +1,19 @@
+{
+ "source": "musique_ans_v1.0_train.jsonl (huggingface.co/datasets/dgslibisey/MuSiQue)",
+ "source_sha256": "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a",
+ "pool": 15639,
+ "corpus_questions": 1000,
+ "documents": 13545,
+ "scored_questions": 500,
+ "hops": {
+  "2": 262,
+  "3": 145,
+  "4": 93
+ },
+ "files_sha256": {
+  "corpus.jsonl": "800b05691a0f738243c6122e1350092a53ecdfa82839545ee9d9c9729a985b49",
+  "queries.jsonl": "64acc6ede6de8d45e84dccd98f47a031f29071c0e3b7b29ac25a090208c5f135",
+  "references.jsonl": "d2148aeeb3d0ebef11142fdfc9fd54342f555dfe14decbbfe750d3458108f81f",
+  "answers.jsonl": "d81b36bcf742eb572c88ba0001053933cda6e338221a3ae938b7bdd50e6832dd"
+ }
+}

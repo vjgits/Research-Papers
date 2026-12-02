@@ -1,0 +1,42 @@
+{
+ "setting": "FRAMES hybrid restricted corpus (MLCommons 2026 HTML where present, else Parasail Oct-2024 text)",
+ "rule": "MLCommons whenever the canonical article exists in the bundle; else Parasail; chosen after alias resolution, no question information",
+ "articles": {
+  "mlcommons": 2485,
+  "parasail": 36
+ },
+ "passages": 142499,
+ "passage_words": {
+  "median": 105,
+  "p90": 139,
+  "p99": 150,
+  "max": 150
+ },
+ "table_row_passages": 35871,
+ "questions_with_missing_required_article": [
+  [
+   "frames__179",
+   [
+    "MISSING:Module:Location_map/data/USA_New_York_City"
+   ]
+  ],
+  [
+   "frames__650",
+   [
+    "MISSING:Category:Summer_Olympics_in_London"
+   ]
+  ]
+ ],
+ "files_sha256": {
+  "corpus.jsonl": "a52c2d7d87a2b990563efdf53382a44154aaa2f9a9f2e4ae819d585461f33484",
+  "queries.jsonl": "2b76161729c88cbf2f3ce8c09581ebf8728d2d7f29b65b007fd04b551dfd5a13",
+  "splits.json": "b67b9b1f39e0c907b97b8af882c0c96f40c0ff04242819215a6eafc76b5730c2",
+  "provenance.json": "6933e9c7f1f2841f63826a082f5275e55a48f7a4435cb16a524a22120d2c41ca"
+ },
+ "evaluator_sha256": {
+  "gold_articles.jsonl": "aad1388e6b1de6f80ec12879d530789234487405b2b8dfb6d70e402dc1cd0641",
+  "article_passages.json": "baa522ef9880440823e46811c99e8ea2138b5403061065bb189cbb4777bf2708"
+ },
+ "mlcommons_bundle_md5": "v41-results/frames_prep/mlc_bundle.md5",
+ "extraction": "v41-experiments/frames/mlc_extract.py"
+}
