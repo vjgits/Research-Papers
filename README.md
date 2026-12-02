@@ -4,7 +4,7 @@ Open research artifacts by **Vijay Suresh** (Independent Researcher) on large la
 
 **ORCID:** [0009-0004-1471-0561](https://orcid.org/0009-0004-1471-0561)
 
-**Research areas:** LLM evaluation, model behavior, AI safety, LLM-as-a-judge, premise critique, problem framing, reproducible benchmarks, responsible AI, and AI governance.
+**Research areas:** LLM evaluation, model behavior, AI safety, LLM-as-a-judge, premise critique, problem framing, multi-hop retrieval and RAG evaluation, reproducible benchmarks, responsible AI, and AI governance.
 
 ## Papers
 
@@ -85,6 +85,19 @@ AI travel assistants can say something important once, early in a long conversat
 - **Paper, data and code (v4.3):** [doi:10.5281/zenodo.23721946](https://doi.org/10.5281/zenodo.23721946)
 - **arXiv:** pending endorsement
 
+### 7. PGER: Agent-Level Evidence Recall Without the Agent
+
+**A cost and latency evaluation of multi-hop retrieval**  
+Current version: **v1.0 · December 2026**
+
+Agentic retrievers find evidence for multi-hop questions by searching and reasoning step by step, and every step costs money and time. This report evaluates **PGER (Proof-Gap Evidence Retrieval)** against a leading agentic LLM retriever on 792 MuSiQue, FRAMES and MultiHop-RAG questions. PGER matches the agent's evidence recall within a 1.5-point non-inferiority margin (91.69% vs 92.15%) at about 79% lower API cost per question and a 25% lower median response time; against the same agent on low-cost models it matches recall with about half the median response time. The report documents more than a dozen follow-up experiments and six lessons for evaluating retrieval under cost and time constraints, with a one-command evaluation package.
+
+- **Project folder:** [PGER-Agent-Level-Evidence-Recall-Without-the-Agent](./PGER-Agent-Level-Evidence-Recall-Without-the-Agent/)
+- **Current PDF v1.0:** [Download manuscript](https://github.com/vjgits/Research-Papers/raw/main/PGER-Agent-Level-Evidence-Recall-Without-the-Agent/paper/v1.0/PGER-Agent-Level-Evidence-Recall-Without-the-Agent-v1.0.pdf)
+- **Paper and evaluation package (v1.0):** [doi:10.5281/zenodo.24738723](https://doi.org/10.5281/zenodo.24738723)
+- **All versions (concept DOI):** [doi:10.5281/zenodo.24738722](https://doi.org/10.5281/zenodo.24738722)
+- **arXiv:** pending endorsement
+
 ## Canonical Zenodo index
 
 | Research object | DOI |
@@ -98,6 +111,8 @@ AI travel assistants can say something important once, early in a long conversat
 | Managing the AI Transition: Overshoot, Non-Replacement, and Adaptive Policy | [10.5281/zenodo.20078381](https://doi.org/10.5281/zenodo.20078381) |
 | No Poker Face: Why AI Can't Keep the Answer to Itself — v1.1 (paper, data and code) | [10.5281/zenodo.23398343](https://doi.org/10.5281/zenodo.23398343) |
 | Never Miss the Narrows — v4.3 (paper, data and code) | [10.5281/zenodo.23721946](https://doi.org/10.5281/zenodo.23721946) |
+| PGER: Agent-Level Evidence Recall Without the Agent — v1.0 (paper and evaluation package) | [10.5281/zenodo.24738723](https://doi.org/10.5281/zenodo.24738723) |
+| PGER — all versions (concept DOI) | [10.5281/zenodo.24738722](https://doi.org/10.5281/zenodo.24738722) |
 
 ## Repository organization
 
@@ -111,6 +126,7 @@ Research-Papers/
 ├── Managing-the-AI-Transition-Overshoot-Non-Replacement-and-Adaptive-Policy/
 ├── No-Poker-Face-Why-AI-Cant-Keep-the-Answer-to-Itself/
 ├── Never-Miss-the-Narrows-What-a-Short-Instruction-Does-and-Doesnt-Fix/
+├── PGER-Agent-Level-Evidence-Recall-Without-the-Agent/
 └── archive/
 ```
 
