@@ -1,0 +1,12 @@
+{
+ "definitions": {
+  "ALIAS": "system's intermediate answer is correct but spelled differently (automatic matcher false positive) -> proof step already correct",
+  "REFERENT": "system resolved a different referent of an ambiguous name/scope (other country, company, county, song vs film) -> entity ambiguity",
+  "DRIFT": "system's sub-question asks a different relation or merges two gold hops -> proof step missing/misformed",
+  "PROPAGATED": "downstream of an earlier wrong step",
+  "NOISE": "gold answer dubious, multi-answer relation or ill-posed MuSiQue question",
+  "MISSING_STEP": "system's reasoning chain has no hop for this gold hop",
+  "CORRECT_STEP": "system's answer matches gold; gold paragraph absent from the five (indirect support)"
+ },
+ "annotator": "single annotator (assistant model reading the gold decomposition and the system chain); exploratory"
+}

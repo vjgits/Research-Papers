@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below rather than the repository."
+title: "PGER: Agent-Level Evidence Recall Without the Agent. A Cost and Latency Evaluation of Multi-Hop Retrieval"
+type: article
+authors:
+  - family-names: Suresh
+    given-names: Vijay
+    orcid: "https://orcid.org/0009-0004-1471-0561"
+    affiliation: "Independent Researcher"
+abstract: >-
+  Evaluates PGER (Proof-Gap Evidence Retrieval), a multi-hop evidence retrieval
+  system, against a leading agentic LLM retriever on 792 MuSiQue, FRAMES and
+  MultiHop-RAG questions. PGER-DS+ matches the agent's evidence recall within a
+  1.5-point non-inferiority margin (91.69% vs 92.15%; difference -0.47 points,
+  95% interval [-1.31, +0.48]; margin prespecified in the first study and applied
+  retrospectively in the second) at about 79% lower API cost per question and a
+  25% lower median response time; against the same agent on low-cost models it
+  matches recall at about 9% lower cost and about half the median response time.
+  The report documents more than a dozen follow-up experiments and six lessons for
+  evaluating retrieval under cost and time constraints, with an evaluation package
+  that recomputes the benchmark statistics.
+version: "1.0"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24738722"
+url: "https://doi.org/10.5281/zenodo.24738722"
+license: CC-BY-4.0
+keywords:
+  - multi-hop retrieval
+  - retrieval-augmented generation
+  - evaluation
+  - cost and latency
+  - non-inferiority
+  - MuSiQue
+  - FRAMES
+  - MultiHop-RAG

@@ -1,0 +1,63 @@
+{"id": "4hop2__724536_444580_75897_19700", "cohort": "dev_musique", "gold_hop": 3, "n_hops": 4, "label": "CORRECT_STEP", "gold_answer": "Brazil", "gold_title": "Portuguese Empire"}
+{"id": "4hop2__72459_31688_31714_59921", "cohort": "dev_musique", "gold_hop": 1, "n_hops": 4, "label": "ALIAS", "gold_answer": "the U.S.", "gold_title": "United States energy independence"}
+{"id": "4hop2__72459_31688_31714_59921", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "Gaddafi", "gold_title": "Muammar Gaddafi"}
+{"id": "3hop2__35882_247266_54090", "cohort": "dev_musique", "gold_hop": 1, "n_hops": 3, "label": "MISSING_STEP", "gold_answer": "Asia", "gold_title": "Translation"}
+{"id": "4hop1__405751_4520_65397_37154", "cohort": "dev_musique", "gold_hop": 4, "n_hops": 4, "label": "REFERENT", "gold_answer": "five-year terms", "gold_title": "Egypt"}
+{"id": "4hop3__145892_362455_28338_160498", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "the United States", "gold_title": "Federal Detention Center, Philadelphia"}
+{"id": "4hop3__145892_362455_28338_160498", "cohort": "dev_musique", "gold_hop": 4, "n_hops": 4, "label": "ALIAS", "gold_answer": "the 9/11 attacks", "gold_title": "September 11 attacks"}
+{"id": "2hop__161414_81382", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 2, "label": "DRIFT", "gold_answer": "a key part of the Spanish Empire", "gold_title": "History of Puerto Rico"}
+{"id": "3hop2__11799_144657_41384", "cohort": "dev_musique", "gold_hop": 1, "n_hops": 3, "label": "REFERENT", "gold_answer": "The United States", "gold_title": "Chihuahua (state)"}
+{"id": "2hop__843377_406192", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 2, "label": "REFERENT", "gold_answer": "Clinton County", "gold_title": "N. Monroe Marshall"}
+{"id": "3hop1__101113_57351_36883", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Christopher Columbus", "gold_title": "Age of Discovery"}
+{"id": "3hop2__337255_248356_83343", "cohort": "dev_musique", "gold_hop": 3, "n_hops": 3, "label": "NOISE", "gold_answer": "1953", "gold_title": "Division of Korea"}
+{"id": "2hop__34948_87091", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 2, "label": "REFERENT", "gold_answer": "at least 129,000 people", "gold_title": "Atomic bombings of Hiroshima and Nagasaki"}
+{"id": "3hop1__122072_164954_56516", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Massachusetts", "gold_title": "MIT Blackjack Team"}
+{"id": "2hop__854082_81382", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 2, "label": "NOISE", "gold_answer": "a key part of the Spanish Empire", "gold_title": "History of Puerto Rico"}
+{"id": "2hop__6100_45004", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 2, "label": "REFERENT", "gold_answer": "1799", "gold_title": "Dutch East India Company"}
+{"id": "4hop1__493923_300471_136629_808442", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "Iraq", "gold_title": "Mu'nis al-Fahl"}
+{"id": "4hop3__546494_461200_68869_261712", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 4, "label": "DRIFT", "gold_answer": "Stanislaus County", "gold_title": "Rancho del R\u00edo Estanislao"}
+{"id": "4hop1__355795_529111_91861_124556", "cohort": "dev_musique", "gold_hop": 3, "n_hops": 4, "label": "NOISE", "gold_answer": "Vasco da Gama", "gold_title": "Chronology of European exploration of Asia"}
+{"id": "2hop__149742_432788", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 2, "label": "NOISE", "gold_answer": "Tim Phillipps", "gold_title": "Daniel Robinson (Neighbours)"}
+{"id": "3hop1__599090_164954_75527", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Massachusetts", "gold_title": "MIT Blackjack Team"}
+{"id": "4hop1__60101_31258_43153_32993", "cohort": "dev_musique", "gold_hop": 3, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "Rocky Mountains", "gold_title": "Appalachian Mountains"}
+{"id": "2hop__252467_500443", "cohort": "dev_musique", "gold_hop": 1, "n_hops": 2, "label": "REFERENT", "gold_answer": "Neil Young", "gold_title": "Pocahontas (song)"}
+{"id": "4hop1__783955_415728_50519_11098", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 4, "label": "DRIFT", "gold_answer": "Bombay", "gold_title": "The Courtesans of Bombay"}
+{"id": "4hop1__783955_415728_50519_11098", "cohort": "dev_musique", "gold_hop": 3, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "India", "gold_title": "Mumbai"}
+{"id": "4hop3__146476_362455_28338_160498", "cohort": "dev_musique", "gold_hop": 4, "n_hops": 4, "label": "ALIAS", "gold_answer": "the 9/11 attacks", "gold_title": "September 11 attacks"}
+{"id": "3hop2__66748_77886_69951", "cohort": "dev_musique", "gold_hop": 1, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Congress", "gold_title": "United States budget process"}
+{"id": "3hop2__66748_77886_69951", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 3, "label": "NOISE", "gold_answer": "The House", "gold_title": "Impeachment in the United States"}
+{"id": "2hop__64650_32505", "cohort": "dev_musique", "gold_hop": 1, "n_hops": 2, "label": "CORRECT_STEP", "gold_answer": "the British Empire", "gold_title": "Aftermath of World War I"}
+{"id": "4hop1__395248_534205_81195_43805", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 4, "label": "ALIAS", "gold_answer": "Argentina", "gold_title": "Warly Ceriani"}
+{"id": "4hop1__395248_534205_81195_43805", "cohort": "dev_musique", "gold_hop": 4, "n_hops": 4, "label": "NOISE", "gold_answer": "Caroline Islands", "gold_title": "Pacific Ocean"}
+{"id": "3hop1__388929_145054_47459", "cohort": "dev_musique", "gold_hop": 3, "n_hops": 3, "label": "ALIAS", "gold_answer": "Chicago house", "gold_title": "Electronic dance music"}
+{"id": "2hop__368401_81382", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 2, "label": "ALIAS", "gold_answer": "a key part of the Spanish Empire", "gold_title": "History of Puerto Rico"}
+{"id": "4hop1__129142_31258_43153_32993", "cohort": "dev_musique", "gold_hop": 3, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "Rocky Mountains", "gold_title": "Appalachian Mountains"}
+{"id": "3hop1__515576_777020_31262", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 3, "label": "DRIFT", "gold_answer": "Tennessee", "gold_title": "William R. Snodgrass Tennessee Tower"}
+{"id": "4hop1__101879_10079_503957_720028", "cohort": "dev_musique", "gold_hop": 4, "n_hops": 4, "label": "ALIAS", "gold_answer": "PRC", "gold_title": "The Shouters"}
+{"id": "4hop3__672860_75897_26851_19700", "cohort": "dev_musique", "gold_hop": 2, "n_hops": 4, "label": "CORRECT_STEP", "gold_answer": "Brazil", "gold_title": "Portuguese Empire"}
+{"id": "2hop__624711_99606", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 2, "label": "CORRECT_STEP", "gold_answer": "Oceania", "gold_title": "Tuvalu"}
+{"id": "2hop__608125_579740", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 2, "label": "REFERENT", "gold_answer": "Belle Fourche", "gold_title": "Belle Fourche Dam"}
+{"id": "2hop__671317_99606", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 2, "label": "CORRECT_STEP", "gold_answer": "Oceania", "gold_title": "Tuvalu"}
+{"id": "2hop__799102_160837", "cohort": "calib_musique", "gold_hop": 1, "n_hops": 2, "label": "REFERENT", "gold_answer": "Venezuela", "gold_title": "Jim\u00e9nez Municipality, Lara"}
+{"id": "3hop1__107046_69948_617898", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 3, "label": "DRIFT", "gold_answer": "Mikhail Gorbachev", "gold_title": "Dissolution of the Soviet Union"}
+{"id": "3hop1__107046_69948_617898", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 3, "label": "PROPAGATED", "gold_answer": "Raisa Maximovna Gorbacheva", "gold_title": "Raisa Gorbacheva"}
+{"id": "3hop1__35504_77886_73073", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 3, "label": "REFERENT", "gold_answer": "The House", "gold_title": "Impeachment in the United States"}
+{"id": "3hop1__180933_763924_573834", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 3, "label": "NOISE", "gold_answer": "jaz", "gold_title": "The Antidote (Ronny Jordan album)"}
+{"id": "3hop1__498834_291186_50964", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Germany", "gold_title": "Stages of a Long Journey"}
+{"id": "3hop1__498834_291186_50964", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Molotov -- Ribbentrop Pact of 1939", "gold_title": "Germany\u2013Soviet Union relations, 1918\u20131941"}
+{"id": "3hop1__667316_145054_47459", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 3, "label": "ALIAS", "gold_answer": "Chicago house", "gold_title": "Electronic dance music"}
+{"id": "3hop1__718872_291186_50964", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Germany", "gold_title": "Stages of a Long Journey"}
+{"id": "3hop1__718872_291186_50964", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Molotov -- Ribbentrop Pact of 1939", "gold_title": "Germany\u2013Soviet Union relations, 1918\u20131941"}
+{"id": "3hop1__827740_71250_135051", "cohort": "calib_musique", "gold_hop": 1, "n_hops": 3, "label": "ALIAS", "gold_answer": "Roman Empire", "gold_title": "John II Komnenos"}
+{"id": "3hop2__11799_706297_41384", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 3, "label": "CORRECT_STEP", "gold_answer": "Jacksonville", "gold_title": "History of Jacksonville, Florida"}
+{"id": "4hop1__179385_534205_81195_43805", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 4, "label": "CORRECT_STEP", "gold_answer": "Argentina", "gold_title": "Warly Ceriani"}
+{"id": "4hop1__179385_534205_81195_43805", "cohort": "calib_musique", "gold_hop": 4, "n_hops": 4, "label": "NOISE", "gold_answer": "Caroline Islands", "gold_title": "Pacific Ocean"}
+{"id": "4hop1__293974_423084_449353_41245", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "UK", "gold_title": "Micro gallery"}
+{"id": "4hop1__293974_423084_449353_82195", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 4, "label": "ALIAS", "gold_answer": "UK", "gold_title": "Micro gallery"}
+{"id": "4hop1__642304_829000_51791_820357", "cohort": "calib_musique", "gold_hop": 4, "n_hops": 4, "label": "NOISE", "gold_answer": "European Union member state", "gold_title": "Francovich v Italy"}
+{"id": "4hop1__75408_46321_1955_53157", "cohort": "calib_musique", "gold_hop": 1, "n_hops": 4, "label": "CORRECT_STEP", "gold_answer": "Brazil (", "gold_title": "2002 FIFA World Cup"}
+{"id": "4hop1__788011_252313_26424_581618", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 4, "label": "CORRECT_STEP", "gold_answer": "London", "gold_title": "James Mason (wrestler)"}
+{"id": "4hop1__8294_15324_26424_581618", "cohort": "calib_musique", "gold_hop": 2, "n_hops": 4, "label": "CORRECT_STEP", "gold_answer": "London", "gold_title": "Elizabeth II"}
+{"id": "4hop2__724536_444580_75897_52596", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 4, "label": "CORRECT_STEP", "gold_answer": "Brazil", "gold_title": "Portuguese Empire"}
+{"id": "4hop3__164419_608613_89818_4107", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 4, "label": "MISSING_STEP", "gold_answer": "the Netherlands", "gold_title": "Dutch language"}
+{"id": "4hop2__724536_733536_75897_36009", "cohort": "calib_musique", "gold_hop": 3, "n_hops": 4, "label": "DRIFT", "gold_answer": "Brazil", "gold_title": "Portuguese Empire"}

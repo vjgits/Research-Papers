@@ -1,0 +1,40 @@
+{
+ "n": 500,
+ "clusters": 208,
+ "largest": 82,
+ "singletons": 129,
+ "sims": 2000,
+ "boot": 2000,
+ "scenarios": {
+  "icc=0.0": {
+   "question": {
+    "coverage": 0.9455,
+    "mean_width_points": 3.8119992812847685
+   },
+   "cluster": {
+    "coverage": 0.9395,
+    "mean_width_points": 3.8262342887036476
+   }
+  },
+  "icc=0.1": {
+   "question": {
+    "coverage": 0.7675,
+    "mean_width_points": 4.02486805282208
+   },
+   "cluster": {
+    "coverage": 0.9385,
+    "mean_width_points": 5.724663400638264
+   }
+  },
+  "icc=0.3": {
+   "question": {
+    "coverage": 0.569,
+    "mean_width_points": 4.54488894279673
+   },
+   "cluster": {
+    "coverage": 0.933,
+    "mean_width_points": 8.918720890735766
+   }
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "pooled": {
+  "C1_vs_agentic_DS": {
+   "diff": -0.39,
+   "ci95": [
+    -1.19,
+    0.5
+   ],
+   "holds": false
+  },
+  "C2_vs_agentic_GPT": {
+   "diff": -0.47,
+   "ci95": [
+    -1.31,
+    0.48
+   ],
+   "holds": false
+  },
+  "vs_ircot": {
+   "diff": 21.64,
+   "ci95": [
+    19.05,
+    23.91
+   ]
+  },
+  "vs_hipporag2": {
+   "diff": 29.84,
+   "ci95": [
+    25.42,
+    33.49
+   ]
+  }
+ },
+ "musique": {
+  "C1_vs_agentic_DS": {
+   "diff": -0.23,
+   "ci95": [
+    -1.39,
+    1.08
+   ],
+   "holds": false
+  },
+  "C2_vs_agentic_GPT": {
+   "diff": -0.9,
+   "ci95": [
+    -1.92,
+    0.26
+   ],
+   "holds": false
+  },
+  "vs_ircot": {
+   "diff": 24.42,
+   "ci95": [
+    20.97,
+    27.43
+   ]
+  },
+  "vs_hipporag2": {
+   "diff": 30.73,
+   "ci95": [
+    25.25,
+    34.87
+   ]
+  }
+ },
+ "frames": {
+  "C1_vs_agentic_DS": {
+   "diff": -0.07,
+   "ci95": [
+    -1.6,
+    1.47
+   ],
+   "holds": false
+  },
+  "C2_vs_agentic_GPT": {
+   "diff": 0.89,
+   "ci95": [
+    -0.8,
+    2.62
+   ],
+   "holds": true
+  },
+  "vs_ircot": {
+   "diff": 16.28,
+   "ci95": [
+    12.47,
+    20.37
+   ]
+  },
+  "vs_hipporag2": null
+ },
+ "mhrag": {
+  "C1_vs_agentic_DS": {
+   "diff": -1.34,
+   "ci95": [
+    -3.04,
+    0.24
+   ],
+   "holds": false
+  },
+  "C2_vs_agentic_GPT": {
+   "diff": -0.43,
+   "ci95": [
+    -2.8,
+    1.95
+   ],
+   "holds": false
+  },
+  "vs_ircot": {
+   "diff": 17.58,
+   "ci95": [
+    13.5,
+    21.84
+   ]
+  },
+  "vs_hipporag2": {
+   "diff": 26.58,
+   "ci95": [
+    21.96,
+    31.2
+   ]
+  }
+ }
+}

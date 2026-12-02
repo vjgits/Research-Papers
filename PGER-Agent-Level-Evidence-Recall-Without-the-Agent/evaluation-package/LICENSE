@@ -1,0 +1,24 @@
+PGER evaluation package v1
+Copyright (c) 2026 Vijay Suresh
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+This licence covers everything in this package that we created: code (code/, study1/code/, study2/data_prep/), labels,
+system outputs, splits, clusters, annotations, manifests and documentation. You may share and adapt it for any purpose,
+including commercially, provided you give appropriate credit (cite the PGER paper and this package), link to the licence
+and indicate changes.
+
+Benchmark-derived content keeps its original licence and must be credited to its creators, wherever it appears in the package
+(including development/ error labels):
+  - MuSiQue (Trivedi, Balasubramanian, Khot and Sabharwal, TACL 2022): CC BY 4.0
+    (questions, passages, answers and gold labels, e.g. study1/data/, study2/data/, study2/gold/musique_gold.jsonl)
+  - FRAMES (Krishna et al., 2024): Apache License 2.0
+    (question ids, gold article lists, Wikipedia article titles, passage-to-article manifests and the article alias table;
+    no question text and no article text)
+  - MultiHop-RAG (Tang and Yang, 2024): ODC-BY
+    (question ids, gold article and fact-unit labels, passage-to-article manifest; no article text)
+
+Not included, and not covered by this licence: Wikipedia article text and the source datasets that study2/data_prep/ downloads
+(the MLCommons FRAMES HTML bundle, whose Wikipedia content is CC BY-SA; parasail-ai/frames-benchmark-wikipedia; and
+yixuantt/MultiHopRAG). Anyone who runs those scripts obtains that content under its own terms and must follow them.

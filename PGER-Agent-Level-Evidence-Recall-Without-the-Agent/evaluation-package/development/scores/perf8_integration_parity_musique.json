@@ -1,0 +1,12 @@
+{
+ "dataset": "musique",
+ "questions": 200,
+ "items_compared": 1446,
+ "mismatches": 0,
+ "MEASURED_cpu_s_total": {
+  "original": 63.9,
+  "patched": 52.2
+ },
+ "note": "patched pass benefits from the per-process memo filled during its own run only (memo starts empty after apply)",
+ "full_prompts_compared": 200
+}

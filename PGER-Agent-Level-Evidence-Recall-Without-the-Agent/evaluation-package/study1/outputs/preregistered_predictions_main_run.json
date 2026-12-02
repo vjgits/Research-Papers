@@ -1,0 +1,86 @@
+{
+ "_status": "COMMITTED 23 Nov 2026 21:22 PT with the owner decision NONINF_MARGIN = 1.5, before any P6 call (values unchanged from the draft)",
+ "primary_delta": {
+  "what": "PGER - AgenticSAG2_published, Recall@5 points, all 500",
+  "point": -0.2,
+  "range80": [
+   -2.0,
+   1.6
+  ],
+  "source": "PROTOCOL_P6_FRESH500.md readiness section (22 Nov)"
+ },
+ "secondary_delta": {
+  "what": "PGER - AgenticSAG2_matched, all 500",
+  "point": 0.0,
+  "range80": [
+   -2.0,
+   2.0
+  ],
+  "basis": "development cohort: PGER 90.94 vs AgenticSAG2_matched 90.93"
+ },
+ "expected_interval_halfwidth": {
+  "value": 1.4,
+  "range": [
+   1.1,
+   2.0
+  ],
+  "basis": "cohort per-question differences placed on the 208 P6 clusters (23 Nov, free)"
+ },
+ "superiority_expected": false,
+ "timing_one_at_a_time": {
+  "PGER": {
+   "median_s": [
+    17,
+    21
+   ],
+   "p90_s": [
+    30,
+    40
+   ]
+  },
+  "AgenticSAG2_published": {
+   "median_s": [
+    24,
+    30
+   ],
+   "p90_s": [
+    36,
+    45
+   ]
+  },
+  "AgenticSAG2_matched": {
+   "median_s": [
+    28,
+    45
+   ],
+   "p90_s": [
+    45,
+    65
+   ],
+   "basis": "cohort DS run median 38.8 s, p90 58.0 s (not one at a time)"
+  }
+ },
+ "cost_per_q_usd": {
+  "PGER": [
+   0.015,
+   0.018
+  ],
+  "AgenticSAG2_published": [
+   0.035,
+   0.04
+  ],
+  "AgenticSAG2_matched": [
+   0.009,
+   0.011
+  ]
+ },
+ "completion": "all three complete within caps (AgenticSAG2_published margin thin: cap stops sends at about $21 spent vs $18.9-19.5 expected)",
+ "non_inferiority": {
+  "margin_points": 1.5,
+  "rule": "lower bound of the 95% global-cluster interval of PGER - AgenticSAG2_published > -1.5",
+  "P_established_estimate": "about 45-50%",
+  "also_reported": "the exact lower bound (so readers can see whether it would also clear -1.0 or -0.5)"
+ },
+ "_release_note": "System labels harmonised with outputs/top5.jsonl for this release; values and wording otherwise as committed.",
+ "note_prices": "The low-cost model's price fell on 23 Nov 2026, before the run; cost predictions for PGER and AgenticSAG2_matched were made at the earlier price."
+}
